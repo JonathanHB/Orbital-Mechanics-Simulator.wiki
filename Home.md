@@ -14,7 +14,7 @@ Planned features:
 
     -Better collision physics which check cancelled kinetic energy against gravitational binding energy so that objects can be split by high energy collisions
 
-    -More efficient trajectory optimization
+    -More efficient trajectory optimization which accounts for the possibility of multiple sets of paths and target intercept velocity (when dealing with bodies without atmospheres to aerobrake in)
 
     -Physics engine will handle mutual collisions of 3 or more objects in a single tick properly
 
@@ -24,10 +24,18 @@ Planned features:
 
     -Shadows in lighting engine?
 
-    -Visual merging of colliding objects? (this will be optional if implemented because unmerged objects serve to display collision history)
+    -Visual merging of colliding objects (this will be optional because unmerged objects serve to display collision history)
 
-    -Nonzero trail thickness?
+    -Nonzero trail thickness
 
     -Hill sphere visualization
 
+    -More in-depth visualization of trajectory optimizer function
+
 -Other:
+
+    -Input file selection/loading/saving during runtime
+
+    -more parameters will be controllable from input files (including for trajectory optimizer)
+
+    -camera movement controls and behavior will be improved
