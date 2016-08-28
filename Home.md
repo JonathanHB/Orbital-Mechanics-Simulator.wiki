@@ -4,9 +4,9 @@ The software uses numerical approximation to simulate the motion of objects in s
 
 Planned features:
 
--Physics:
+-More pages and contents for this wiki :)
 
-    -Simulation of space elevators and other types of orbiting cable
+-Physics:
 
     -Simulation of tidal forces inducing rotation and ripping apart objects
 
@@ -24,9 +24,7 @@ Planned features:
 
     -Shadows in lighting engine?
 
-    -Visual merging of colliding objects (this will be optional because unmerged objects serve to display collision history)
-
-    -Nonzero trail thickness
+    -Visual merging of colliding objects (this will be optional because unmerged objects serve to display collision history, which is useful). It has been implemented successfully in the code but is not used.
 
     -Hill sphere visualization
 
@@ -37,5 +35,3 @@ Planned features:
     -Input file selection/loading/saving during runtime
 
     -more parameters will be controllable from input files (including for trajectory optimizer)
-
-    -camera movement controls and behavior will be improved
