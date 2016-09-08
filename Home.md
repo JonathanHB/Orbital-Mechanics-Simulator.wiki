@@ -32,6 +32,4 @@ Planned features:
 
 -Other:
 
-    -Input file selection/loading/saving during runtime
-
     -more parameters will be controllable from input files (including for trajectory optimizer)
